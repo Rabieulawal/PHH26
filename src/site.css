@@ -867,6 +867,58 @@ h3 {
   text-underline-offset: 0.2em;
 }
 
+.sponsors__list {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 1.25rem 0 0;
+  border-block-start: 1px solid var(--line);
+  list-style: none;
+}
+
+.sponsors__list[hidden] {
+  display: none;
+}
+
+.sponsors__item {
+  display: flex;
+  min-width: 0;
+  min-height: 10rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 253, 247, 0.48);
+  text-align: center;
+}
+
+.sponsors__logo-link {
+  display: grid;
+  min-width: 0;
+  min-height: 4rem;
+  place-items: center;
+}
+
+.sponsors__logo {
+  width: min(var(--sponsor-logo-width, 240px), 100%);
+  height: min(var(--sponsor-logo-height, 96px), 9rem);
+  object-fit: contain;
+}
+
+.sponsors__role {
+  margin: 0;
+  color: var(--ink-soft);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.025em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
 .registration {
   background: var(--ink);
   color: var(--paper);
